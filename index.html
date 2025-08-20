@@ -1,0 +1,131 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- nav-start -->
+    <nav class="navbar sticky-top navbar-expand-lg dark-bg border-bottom border-dark fw-medium">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">KALPAK</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- nav-end -->
+
+    <!-- hero-section start -->
+    <div class="hero container pt-5">
+        <div class="row secondary-text p-3 mt-5">
+            <div class="col-lg-8 col-md-8 col-12">
+                <h2 class="fw-bold display-4 text-gradient-1">Kalpak P S</h2>
+                <h4 class="py-4">Aspiring Full-Stack Developer</h4>
+                <p class="hero-p mb-5">
+                    Passionate computer science student with a love for 
+                    creating innovative web solutions. Currently mastering 
+                    modern technologies to build the next generation of digital experiences.
+                </p>
+                <button type="button" class="btn btn-1 gradient-1 rounded-pill fw-semibold me-3">View My Work</button>
+                <button type="button" class="btn btn-2 btn-outline rounded-pill fw-semibold">Get In Touch</button>
+            </div>
+
+            <div class="col-lg-4 col-md-4 col-12 p-4">
+                <div class="w-75 d-flex justify-content-center align-items-center">
+                    <img class="w-100 rounded-circle" src="./images/hans-eiskonen-8Pm_A-OHJGg-unsplash.jpg" alt="no image found">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- hero-section end -->
+
+    <!-- About-Section start -->
+    <div class="about container" id="about">
+        <h2 class="fw-bold text-center mb-5 fs-1">About Me</h2>
+        <div class="row justify-content-center">
+            <div class="about-body col-8 border border-secondary border-opacity-25 p-5 rounded-4">
+                <p class="lead mb-4">I'm a dedicated computer science student with a passion for fullstack development. My journey in programming began with curiosity and has evolved into a deep commitment to creating meaningful digital solutions.</p>
+                <p class="mb-4">Currently pursuing my degree while building practical experience through personal projects and internships. I believe in the power of technology to solve real-world problems and create positive impact.</p>
+                <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or collaborating with fellow developers on exciting challenges.</p>
+            </div>
+        </div>
+    </div>
+    <!-- About-Section end -->
+
+    <!-- Technical Skills start -->
+    <div class="skills container mb-5" id="skills">
+        <h2 class="fw-bold text-center mb-5 fs-1">Technical Skills</h2>
+        <div class="row">
+            <div class="skill col-lg-3 col-md-6 col-12 mb-4">
+                <div class="skill-card border border-secondary border-opacity-25 rounded-4 text-center d-flex flex-column align-items-center">
+                    <i class="fa-brands fa-html5 display-5 pt-5 pb-4"></i>
+                    <h5 class="mb-4 fw-semibold px-3">Frontend Development</h5>
+                    <p class="px-5">HTML5, CSS3, JavaScript, React, Bootstrap</p>
+                    <div class="rating-bar mt-2">
+                        <div class="rating-fill"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill col-lg-3 col-md-6 col-12 mb-4">
+                <div class="skill-card border border-secondary border-opacity-25 rounded-4 text-center d-flex flex-column align-items-center">
+                    <i class="fa-solid fa-server display-5 pt-5 pb-4"></i>
+                    <h5 class="mb-4 fw-semibold px-3">Backend Development</h5>
+                    <p class="px-5">Node.js, Python, Express, MongoDB</p>
+                    <div class="rating-bar mt-2">
+                        <div class="rating-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill col-lg-3 col-md-6 col-12 mb-4">
+                <div class="skill-card border border-secondary border-opacity-25 rounded-4 text-center d-flex flex-column align-items-center">
+                    <i class="fa-solid fa-database display-5 pt-5 pb-4"></i>
+                    <h5 class="mb-4 fw-semibold px-3">Database Management</h5>
+                    <p class="px-5">MySQL, PostgreSQL, MongoDB</p>
+                    <div class="rating-bar mt-2">
+                        <div class="rating-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill col-lg-3 col-md-6 col-12 mb-4">
+                <div class="skill-card border border-secondary border-opacity-25 rounded-4 text-center d-flex flex-column align-items-center">
+                    <i class="fab fa-git-alt display-5 pt-5 pb-4"></i>
+                    <h5 class="mb-4 fw-semibold px-3">Version Control</h5>
+                    <p class="px-5">Git, GitHub, Collaborative Development</p>
+                    <div class="rating-bar mt-2">
+                        <div class="rating-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Technical Skills end -->
+</body>
+</html>
